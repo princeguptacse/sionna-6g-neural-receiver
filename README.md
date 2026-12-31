@@ -13,6 +13,8 @@ This project simulates a **16-QAM wireless link over an AWGN channel** using **N
 
 ## Observed Results (Google Colab Run)
 
+![Classical vs AI Neural Receiver BER Curve](ber_comparison.png)
+
 ### Classical 16-QAM Demapper vs. AI Neural Receiver (PyTorch)
 
 | Eb/N0 (dB) | Classical 16-QAM BER | AI Neural Receiver (PyTorch) BER |
